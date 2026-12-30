@@ -1,3 +1,4 @@
+
 # Michael Onyango
 
 **Software Engineer | AI Development**
@@ -6,7 +7,7 @@ I develop web and mobile applications, integrate AI technologies, and build soft
 
 Kisii, Kenya · Open to collaboration and freelance work.
 
-[Portfolio](https://eloquentmike-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/michael-onyango-179291372/) · [Email](mailto\:okechmichael2004@gmail.com)
+[Portfolio](https://eloquentmike-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/michael-onyango-179291372/) · [Email](mailto:okechmichael2004@gmail.com)
 
 ---
 
@@ -14,27 +15,39 @@ Kisii, Kenya · Open to collaboration and freelance work.
 
 **Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,javascript,typescript,java,cpp,html,css](https://skillicons.dev/icons?i=python,javascript,typescript,java,cpp,html,css)" alt="Programming languages" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,java,cpp,html,css" alt="Python, JavaScript, TypeScript, Java, C++, HTML and CSS" />
+</p>
 
 **Frontend**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css](https://skillicons.dev/icons?i=react,nextjs,html,css)" alt="Frontend technologies" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css" alt="React, Next.js, HTML and CSS" />
+</p>
 
 **Backend**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,django,fastapi](https://skillicons.dev/icons?i=nodejs,express,django,fastapi)" alt="Backend technologies" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi" alt="Node.js, Express, Django and FastAPI" />
+</p>
 
 **Mobile**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=androidstudio,react](https://skillicons.dev/icons?i=androidstudio,react)" alt="Mobile development" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=androidstudio,react" alt="Android Studio and React" />
+</p>
 
 **Databases & Platforms**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgresql,supabase,firebase](https://skillicons.dev/icons?i=mysql,mongodb,postgresql,supabase,firebase)" alt="Databases and platforms" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql,supabase,firebase" alt="MySQL, MongoDB, PostgreSQL, Supabase and Firebase" />
+</p>
 
 **Tools**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" alt="Development tools" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code and Postman" />
+</p>
 
 ---
 
@@ -49,7 +62,7 @@ Kisii, Kenya · Open to collaboration and freelance work.
 
 ### AI & Machine Learning
 
-- LLM integration
+- Large Language Model (LLM) integration
 - AI model fine-tuning
 - Applied AI development
 - AI research and experimentation
@@ -62,11 +75,11 @@ Software architecture, AI model development, and scalable application design.
 
 ### GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=okech-michael&theme=github_dark](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=okech-michael\&theme=github_dark)" width="100%" alt="GitHub profile summary" />
-\</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=okech-michael&theme=github_dark" width="100%" alt="GitHub profile summary" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=okech-michael&show_icons=true&hide_border=true&theme=github_dark](https://github-readme-stats.vercel.app/api?username=okech-michael\&show_icons=true\&hide_border=true\&theme=github_dark)" height="165" alt="GitHub statistics" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=okech-michael&layout=compact&hide_border=true&theme=github_dark](https://github-readme-stats.vercel.app/api/top-langs/?username=okech-michael\&layout=compact\&hide_border=true\&theme=github_dark)" height="165" alt="Most used languages" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=okech-michael&show_icons=true&hide_border=true&theme=github_dark" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=okech-michael&layout=compact&hide_border=true&theme=github_dark" height="165" alt="Most used programming languages" />
+</p>
