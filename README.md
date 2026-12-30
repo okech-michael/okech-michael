@@ -69,7 +69,7 @@ Kisii, Kenya · Open to collaboration and freelance work.
 
 ### Currently Exploring
 
-Software architecture, AI model development, and scalable application design.
+AI architecture, AI model development, and scalable applications design & development.
 
 ---
 
